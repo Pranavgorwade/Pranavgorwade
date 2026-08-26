@@ -85,14 +85,6 @@
 
 ---
 
-## 🚀 What I'm Working On
-
-![Coding Animation](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
-
-**Backend Development • Web Development • Problem Solving • Learning**
-
----
-
 
 ## 👋 Thanks for Visiting
 
