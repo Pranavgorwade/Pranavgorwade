@@ -1,93 +1,183 @@
-# 👋 Hi, I'm Pranav Gorwade
 
-![Profile Views](https://komarev.com/ghpvc/?username=Pranavgorwade&label=Profile%20Views&color=0e75b6&style=for-the-badge)
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:3A506B&height=200&section=header&text=Pranav%20Gorwade&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20Developer&descAlignY=55&descSize=18" width="100%" />
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Pranav+Gorwade;Computer+Science+Student;Frontend+Developer;Always+Learning+Something+New!" alt="Typing SVG" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Pranavgorwade&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/Pranavgorwade?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
+<img src="https://img.shields.io/github/stars/Pranavgorwade?label=Total%20Stars&style=for-the-badge&color=yellow" alt="Stars" />
+
+<br/><br/>
+
+<a href="https://pranavportfolio2006.vercel.app/">
+<img src="https://img.shields.io/badge/Visit%20My%20Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-![Coding](https://cd.dribbble.com/users/730703/screenshots/6581243/avento.gif)
+<img align="right" alt="Coding" width="300" src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Developer.gif" />
 
-- 🔭 Currently working on **Backend Development**
-- 💻 Passionate about **Web Development**
-- 🌱 Continuously learning and improving my development skills
-- 🎓 Pursuing **Bachelor of Computer Science**
-- 🏫 Studying under **Visvesvaraya Technological University (VTU)**
-- 🔄 Joined the degree program through **Lateral Entry after Polytechnic Diploma**
-- 📍 Based in **India**
-- 📫 Email: **[gorwadepranav4@gmail.com](mailto:gorwadepranav4@gmail.com)**
+Hello! I'm **Pranav Gorwade**, a Computer Science student who enjoys learning new technologies and building practical applications.
+
+- 🎓 Pursuing Bachelor of Computer Science
+- 🏫 K.L.E. College of Engineering & Technology, Chikodi
+- 🎯 Affiliated with Visvesvaraya Technological University (VTU)
+- 📚 Entered through lateral entry after completing my Polytechnic Diploma
+- 🌍 Based in India
+- 💻 Interested in Web Development and Software Development
+- 🚀 Always exploring new technologies and improving my skills
+- 📫 Email: **gorwadepranav4@gmail.com**
+
+<br clear="right"/>
 
 ---
 
 ## 🎓 Education
 
-### Bachelor of Computer Science
-
-**K.L.E. College of Engineering & Technology, Chikodi**
-
-**Visvesvaraya Technological University (VTU)**
-
-- Computer Science
-- Lateral Entry after Polytechnic Diploma
+| Qualification | Institution |
+|---|---|
+| Bachelor of Computer Science | K.L.E. College of Engineering & Technology, Chikodi |
+| University | Visvesvaraya Technological University (VTU) |
+| Previous Education | Polytechnic Diploma |
 
 ---
 
-## 🤝 Connect With Me
+## 🛠️ Technical Skills
 
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/GorwadePranav)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranav-gorwade-082883304/)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/pavan.gorwade.14)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/pgorwade)
+### Programming Languages
 
----
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,cpp,js" />
+</p>
 
-## 🛠️ Languages & Tools
+### Frontend Development
 
-### 💻 Languages
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind" />
+</p>
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+### Backend & Services
 
-### ⚛️ Frameworks & Technologies
+<p align="left">
+<img src="https://skillicons.dev/icons?i=firebase,appwrite" />
+</p>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Appwrite](https://img.shields.io/badge/Appwrite-F02D65?style=flat-square&logo=appwrite&logoColor=white)
+### Tools & Platforms
 
-### 🎨 Tools
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux" />
+</p>
 
 ---
 
-## 🚀 Currently Working On
+## 🌐 My Portfolio
 
-![Coding Animation](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
+<div align="center">
 
-**Backend Development • Web Development • Problem Solving • Learning**
+<a href="https://pranavportfolio2006.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+<br/><br/>
+
+Explore my portfolio to know more about me and my development journey.
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Pranavgorwade&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranavgorwade&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Pranavgorwade&theme=tokyonight&hide_border=true" width="80%" />
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pranavgorwade&theme=tokyo-night&hide_border=true" width="100%" />
+
+</div>
 
 ---
 
 ---
 
-## 📊 GitHub
+## 📌 GitHub Information
 
-[![GitHub](https://img.shields.io/badge/GitHub-Pranavgorwade-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranavgorwade)
+<div align="center">
 
-[![Repositories](https://img.shields.io/badge/Repositories-24-2F81F7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranavgorwade?tab=repositories)
+<img src="https://img.shields.io/github/created-at/Pranavgorwade/Pranavgorwade?style=for-the-badge&color=blue" alt="GitHub Profile Repository" />
 
-[![Followers](https://img.shields.io/github/followers/Pranavgorwade?style=for-the-badge&logo=github&label=Followers)](https://github.com/Pranavgorwade?tab=followers)
+<img src="https://img.shields.io/github/last-commit/Pranavgorwade/Pranavgorwade?style=for-the-badge&color=00D9FF" alt="Last Commit" />
+
+</div>
 
 ---
 
+## 🤝 Let's Connect
 
-## 👋 Thanks for Visiting
+<div align="center">
 
-**Thanks for visiting my GitHub profile! 👨‍💻**
+<a href="mailto:gorwadepranav4@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-*Keep learning. Keep building. Keep growing.*
+<a href="https://www.linkedin.com/in/pranav-gorwade-082883304/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/Pranavgorwade">
+<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://x.com/GorwadePranav">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<a href="https://www.instagram.com/pgorwade">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<a href="https://www.facebook.com/pavan.gorwade.14">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:3A506B&height=120&section=footer" width="100%" />
+
+**Keep Learning | Keep Building | Keep Growing**
+
+</div>
